@@ -9,7 +9,7 @@ permalink: /about/
 
 Hello, this is Shunan（楠树）. 
 
-I am interested in remote sensing, glaciology, and hydrology. Postdoc at the University of Copenhagen and part of the [AVOCA - Arctic biogenic Volatile Organic Compounds from Above](https://github.com/KU-AVOCA) project. 
+I am interested in remote sensing, glaciology, and hydrology. Postdoc at Aarhus University. 
 
 **GitHub Page**: [https://www.glacier-hub.com/](https://www.glacier-hub.com/)
 ### 🌐 Connect with Me
@@ -19,8 +19,8 @@ I am interested in remote sensing, glaciology, and hydrology. Postdoc at the Uni
 [![SCOPUS](https://img.shields.io/badge/Scopus-iD-orange)](https://www.scopus.com/authid/detail.uri?authorId=57199645939)
 [![Web of Science](https://img.shields.io/badge/WoS-ResearcherID-purple)](https://www.webofscience.com/wos/author/record/AFO-9365-2022)
 
-### 📊 GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api?username=fsn1995&show_icons=true&hide=issues" />
+<!-- ### 📊 GitHub Stats
+<img src="https://github-readme-stats.vercel.app/api?username=fsn1995&show_icons=true&hide=issues" /> -->
 
 ### 🛠️ Skills
 <p align="left">
@@ -37,18 +37,22 @@ I am interested in remote sensing, glaciology, and hydrology. Postdoc at the Uni
 ### 🏫 Education and Affiliation
 <p align="left">
   <a href="https://ku.dk" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ku-ucph-logo-svg.svg/1024px-Ku-ucph-logo-svg.svg.png" alt="UCPH" width="70" style="vertical-align: 80%"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Ku-ucph-logo-svg.svg?utm_source=da.wikipedia.org&utm_campaign=index&utm_content=original" alt="UCPH" width="70" style="vertical-align: 80%"/>
   </a>
   <a href="https://www.au.dk" target="_blank">
     <img src="https://github.com/fsn1995/fsn1995.github.io/raw/master/assets/images/icon/csm_au_segl_cms287_4b4ef98221.png" alt="AU" width="70" style="vertical-align: 80%"/>
   </a>
   <a href="https://www.uu.se" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Uppsala_University_logo.svg/1200px-Uppsala_University_logo.svg.png" alt="UU" width="65" style="vertical-align: 90%"/>
+    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Uppsala_University_logo.svg/960px-Uppsala_University_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" alt="UU" width="65" style="vertical-align: 90%"/>
   </a>
   <a href="http://english.ccnu.edu.cn/" target="_blank">
     <img src="https://github.com/fsn1995/fsn1995.github.io/raw/master/assets/images/icon/1519866978104.png" alt="CCNU" width="70" style="vertical-align: 80%"/>
   </a>
 </p>
+
+<!-- reference
+https://github.com/anuraghazra/github-readme-stats
+https://github.com/antonkomarev/github-profile-views-counter -->
 
 ### 📄 Curriculum Vitae
 <details>
